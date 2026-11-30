@@ -45,6 +45,7 @@ Now we've given it both the problem and an approach to solving it.
 | [Fetch Data Like Corbin](fetch-data-like-corbin/SKILL.md) | Load and save server data with TanStack Query without losing what the user already sees or typed. |
 | [SQL Like Corbin](sql-like-corbin/SKILL.md) | Use typed database access, compose safe queries, batch work, and roll back related changes together. |
 | [Scaffold Like Corbin](scaffold-like-corbin/SKILL.md) | Start with the apps you actually need and make development, checks, and releases straightforward. |
+| [Monorepo Like Corbin](monorepo-like-corbin/SKILL.md) | Coordinate apps, scope dependencies, share configuration, and build focused libraries with real usage examples. |
 
 ## Put a few together
 

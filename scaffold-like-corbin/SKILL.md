@@ -7,6 +7,8 @@ description: "Scaffold projects and configure workspace, CI, and package-release
 
 Prefer a monorepo for related applications and packages so they can evolve together. Preserve the user's requested scope and explicit repository constraints.
 
+When organizing workspace dependencies, shared configuration, library examples, or multi-app development, also use `monorepo-like-corbin` when available for the detailed monorepo preferences.
+
 ## Choose the smallest useful structure
 
 - Start related apps and packages in one repository rather than creating a separate repository for each.

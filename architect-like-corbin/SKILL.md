@@ -32,6 +32,8 @@ Before calling the migration complete, trace an edit through the new state owner
 
 ## Keep reusable packages independent
 
+When defining monorepo package boundaries or extensible library APIs, also use `monorepo-like-corbin` when available for the focused package and plugin preferences.
+
 For a package intended for reuse, separate its general capability from the consuming application's identity and integrations.
 
 - Keep application branding, product-specific copy, and application-specific integration wiring in the consumer.
